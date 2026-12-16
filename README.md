@@ -5,11 +5,6 @@ who likes programming and learning new things about computers,
 mostly interested in backend development, system design, and microservices.  
 Occasional hackathon participant.
 
-# Currently Working On
-
-- Bachelor's project
-- ToDo app
-
 # Tech Stack
 
 **Languages:** C#, TS, JS, C++, Python (occasionally)
