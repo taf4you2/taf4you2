@@ -27,8 +27,8 @@ I have to admit that I'm still learning new things about these technologies.
 
 | Event | Date | Achievement |
 |-------|------|-------------|
-| BIT Hackathon | 05–06.12.2026 | Distinction |
-| HackBB | 19–20.09.2026 | Participant |
+| BIT Hackathon | 05–06.12.2026 | Jury Distinction |
+| HackBB | 19–20.09.2026 |  |
 
 # Development Workflow
 
