@@ -23,6 +23,13 @@ I have to admit that I'm still learning new things about these technologies.
 | [SoftwareFromClick](https://github.com/taf4you2/SoftwareFromClick) | A desktop application for AI-assisted code generation using customizable templates. | C#, .NET, WPF, SQLite |
 | [biai](https://github.com/taf4you2/biai) | An EEG signal processing pipeline for data preprocessing, artifact removal, and spectrogram generation. | Python |
 
+# Hackathons
+
+| Event | Date | Achievement |
+|-------|------|-------------|
+| BIT Hackathon | 05–06.12.2026 | Distinction |
+| HackBB | 19–20.09.2026 | Participant |
+
 # Development Workflow
 
 I use AI coding agents in my daily workflow, supported by a collection of skills I've gathered and customized.
